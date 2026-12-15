@@ -1223,7 +1223,14 @@
 					<selected>Skin.HasSetting(show_breadcrumbs_countonly)</selected>
 					<visible>Skin.HasSetting(show_breadcrumbs)</visible>
 				</control>
-				<control type="label" id="30018">
+
+                                <control type="radiobutton" id="727">
+                                        <label>Show library header</label>
+                                        <include>DefaultSettingButton</include>
+                                        <onclick>Skin.ToggleSetting(hide_libraryheader)</onclick>
+                                        <selected>!Skin.HasSetting(hide_libraryheader)</selected>
+                                </control>
+<control type="label" id="30018">
 					<textoffsetx>45</textoffsetx>
 					<top>0</top>
 					<height>80</height>
