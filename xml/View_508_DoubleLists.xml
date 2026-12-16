@@ -245,7 +245,6 @@
 							<width>32</width>
 							<height>32</height>
 							<texture colordiffuse="grey">$VAR[ListWatchedIconVar]</texture>
-							<visible>![Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png)]</visible>
 							<visible>Container.Content(sets)</visible>
 							<visible>Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0)</visible>
 						</control>
@@ -263,7 +262,6 @@
 							<width>32</width>
 							<height>32</height>
 							<texture colordiffuse="grey">$VAR[ListWatchedIconVar]</texture>
-							<visible>![Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png)]</visible>
 							<visible>Container.Content(seasons)</visible>
 							<visible>Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0)</visible>
 						</control>
@@ -688,7 +686,6 @@
 							<width>32</width>
 							<height>32</height>
 							<texture colordiffuse="grey">$VAR[ListWatchedIconVar]</texture>
-							<visible>![Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png)]</visible>
 							<visible>Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0)</visible>
 						</control>
 						<control type="label">
@@ -863,7 +860,6 @@
 							<width>32</width>
 							<height>32</height>
 							<texture colordiffuse="grey">$VAR[ListWatchedIconVar]</texture>
-							<visible>![Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png)]</visible>
 							<visible>Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0)</visible>
 						</control>
 						<control type="label">

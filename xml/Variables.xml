@@ -2047,12 +2047,6 @@
 		<value condition="ListItem.HasArchive">windows/pvr/archive.png</value>
 		<value condition=" !String.StartsWith(container.folderpath,plugin://) + Container.Content(seasons)">overlays/watched/set.png</value>
 	</variable>
-   <variable name="VideoListWatchedForegroundVisibleVar">
-           <value condition="Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0) + String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !ListItem.IsRecording + !ListItem.IsPlaying + !ListItem.IsResumable + !ListItem.IsParentFolder + !ListItem.IsCollection + !ListItem.HasVideoVersions">true</value>
-   </variable>
-   <variable name="VideoWallWatchedForegroundVisibleVar">
-           <value condition="Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0) + !ListItem.IsRecording + !ListItem.HasReminder + !ListItem.HasTimer + [!ListItem.IsCollection | Container.Content(sets) | Window.IsVisible(Home)] + [!ListItem.HasVideoVersions | Control.HasFocus(6)] + !ListItem.HasArchive + !ListItem.IsPlaying + [!ListItem.IsResumable | String.IsEqual(ListItem.DBType,tvshow)]">true</value>
-   </variable>
 
 	<!-- Breadcrumbs -->
 	<variable name="BreadcrumbsVideoVar">
