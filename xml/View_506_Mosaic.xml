@@ -277,6 +277,14 @@
 						<aspectratio>scale</aspectratio>
 						<visible>Skin.HasSetting(greyedout_watched) + Integer.IsGreater(ListItem.Playcount,0) + Skin.HasSetting(show_borders)</visible>
 					</control>
+                                        <control type="image">
+                                                <left>30</left>
+                                                <top>300</top>
+                                                <width>28</width>
+                                                <height>28</height>
+                                                <texture>$VAR[WallWatchedIconVar]</texture>
+                                                <visible>$VAR[VideoWallWatchedForegroundVisibleVar]</visible>
+                                        </control>
 				</itemlayout>
 				<focusedlayout height="310" width="210" condition="Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(seasons) | Container.Content(musicvideos) | [String.StartsWith(Container.FolderPath,plugin://plugin.video) + Skin.HasSetting(use_posters)]">
 					<control type="group">
