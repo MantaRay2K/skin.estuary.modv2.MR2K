@@ -2015,6 +2015,10 @@
 		<value condition="!String.IsEmpty(Container.ListItem.Property(FanartCode))">$INFO[Skin.String(WeatherFanart.path)]$INFO[Container.ListItem.Property(FanartCode)]$INFO[Skin.String(WeatherFanart.ext)]</value>
 		<value condition="!String.IsEmpty(Window(weather).Property(current.fanartcode)) + !String.IsEmpty(Skin.String(weatherfanart.path))">$INFO[Skin.String(weatherfanart.path)]$INFO[Window(Weather).Property(Current.FanartCode)]$INFO[Skin.String(weatherfanart.ext)]</value>
 	</variable>
+	<variable name="WatchedIndicatorShapeLabelVar">
+		<value condition="Skin.HasSetting(watched_indicator_standard)">$LOCALIZE[31725]</value>
+		<value>$LOCALIZE[31726]</value>
+	</variable>
 	<variable name="ListWatchedIconVar">
 		<value condition="ListItem.IsRecording">windows/pvr/record.png</value>
 		<value condition="ListItem.IsPlaying">overlays/watched/OverlayPlaying-List.png</value>
@@ -2023,7 +2027,7 @@
 		<value condition="ListItem.IsCollection">overlays/set.png</value>
 		<value condition="ListItem.HasVideoVersions">overlays/versions.png</value>
 		<value condition="ListItem.IsFolder + String.IsEmpty(Listitem.dbtype) + !String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !ListItem.IsParentFolder">overlays/folder.png</value>
-		<value condition="Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png)">extras/watched/watched-circled-green.png</value>
+		<value condition="Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !Skin.HasSetting(watched_indicator_standard)">extras/watched/watched-circled-green.png</value>
 		<value condition="!String.IsEmpty(ListItem.Overlay) + !String.IsEqual(ListItem.Overlay,OverlayUnwatched.png)">$INFO[ListItem.Overlay]</value>
 		<value condition="!Skin.HasSetting(show_vsize) + !ListItem.IsParentfolder">$INFO[ListItem.Overlay]</value>
 		<value condition="String.IsEqual(ListItem.VideoResolution,8K)">overlays/8k.png</value>
@@ -2040,7 +2044,7 @@
 		<value condition="ListItem.HasVideoVersions + !Control.HasFocus(6)">overlays/versions.png</value>
 		<value condition="ListItem.IsPlaying">overlays/watched/OverlayPlaying-List.png</value>
 		<value condition="ListItem.IsResumable + !String.IsEqual(ListItem.DBType,tvshow)">overlays/watched/resume.png</value>
-		<value condition="Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + Integer.IsGreater(ListItem.Playcount,0)">extras/watched/watched-circled-green.png</value>
+		<value condition="Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + Integer.IsGreater(ListItem.Playcount,0) + !Skin.HasSetting(watched_indicator_standard)">extras/watched/watched-circled-green.png</value>
 		<value condition="Integer.IsGreater(ListItem.Playcount,0) + [Window.IsVisible(script-globalsearch-main.xml) | Window.IsVisible(script-globalsearch.xml)]">OverlayWatched.png</value>
 		<value condition="Integer.IsGreater(ListItem.Playcount,0) + [String.IsEqual(Container(9000).ListItem.Property(widget),PersonalWidgetList) | String.IsEqual(Container(9000).ListItem.Property(widget),PersonalWidgetPanel)]">overlaywatched.png</value>
 		<value condition="Integer.IsGreater(ListItem.Playcount,0)">overlaywatched.png</value>

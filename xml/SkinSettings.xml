@@ -984,6 +984,12 @@
 					<onclick>Skin.ToggleSetting(greyedout_watched)</onclick>
 					<selected>Skin.HasSetting(greyedout_watched)</selected>
 				</control>
+				<control type="button" id="922">
+					<label>$LOCALIZE[31724]</label>
+					<include>DefaultSettingButton</include>
+					<onclick>Skin.SelectBool(31724, 31726|, 31725|watched_indicator_standard)</onclick>
+					<label2>$VAR[WatchedIndicatorShapeLabelVar]</label2>
+				</control>
 				<control type="radiobutton" id="903">
 					<label>$LOCALIZE[31268]</label>
 					<include>DefaultSettingButton</include>

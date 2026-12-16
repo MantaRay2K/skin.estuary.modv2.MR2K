@@ -67,6 +67,16 @@
                                 <width>36</width>
                                 <texture>$VAR[ListWatchedIconVar]</texture>
                                 <visible>!String.StartsWith(Container.FolderPath,plugin://)</visible>
+                                <visible>![Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !Skin.HasSetting(watched_indicator_standard)]</visible>
+                            </control>
+                            <control type="image">
+                                <centerleft>50%</centerleft>
+                                <top>9</top>
+                                <height>36</height>
+                                <width>36</width>
+                                <texture colordiffuse="FF20CB71">extras/watched/watched-circled-white.png</texture>
+                                <visible>!String.StartsWith(Container.FolderPath,plugin://)</visible>
+                                <visible>Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !Skin.HasSetting(watched_indicator_standard)</visible>
                             </control>
                             <control type="image">
                                 <centerleft>50%</centerleft>
@@ -142,6 +152,16 @@
                                 <height>36</height>
                                 <texture>$VAR[ListWatchedIconVar]</texture>
                                 <visible>!String.StartsWith(Container.FolderPath,plugin://)</visible>
+                                <visible>![Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !Skin.HasSetting(watched_indicator_standard)]</visible>
+                            </control>
+                            <control type="image">
+                                <left>5</left>
+                                <bottom>640</bottom>
+                                <width>36</width>
+                                <height>36</height>
+                                <texture colordiffuse="FF20CB71">extras/watched/watched-circled-white.png</texture>
+                                <visible>!String.StartsWith(Container.FolderPath,plugin://)</visible>
+                                <visible>Window.Is(videos) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + String.IsEqual(ListItem.Overlay,OverlayWatched.png) + !Skin.HasSetting(watched_indicator_standard)</visible>
                             </control>
                             <control type="image">
                                 <width>100%</width>
